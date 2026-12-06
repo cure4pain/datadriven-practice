@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Medium | 2026-10-16 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Hard | 2026-10-16 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Medium | 2026-10-16 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Easy | 2026-10-16 |
+| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-16 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-10-15 |
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-10-15 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-15 |
