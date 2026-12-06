@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Medium | 2026-10-15 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Easy | 2026-10-15 |
 | [Content Page Spreads](./practice/sql/content-page-spreads) | SQL | Hard | 2026-10-15 |
-| [The Full Picture](./practice/sql/the-full-picture) | SQL | Easy | 2026-10-15 |
+| [The Full Picture](./practice/sql/the-full-picture) | SQL | Hard | 2026-10-15 |
 | [Crossed Signals](./practice/sql/crossed-signals) | SQL | Hard | 2026-10-15 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-10-15 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
