@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [The Full Picture](./practice/sql/the-full-picture) | SQL | Easy | 2026-10-15 |
 | [Crossed Signals](./practice/sql/crossed-signals) | SQL | Hard | 2026-10-15 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-10-15 |
-| [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Medium | 2026-10-15 |
+| [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-10-14 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-14 |
 | [Best Day for Ad Revenue](./practice/sql/best-day-for-ad-revenue) | SQL | Medium | 2026-10-14 |
