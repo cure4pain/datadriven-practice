@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Medium | 2026-10-14 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-10-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-14 |
-| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Easy | 2026-10-14 |
+| [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-10-14 |
 | [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-10-14 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-07-20 |
 
