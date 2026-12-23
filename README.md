@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-15 |
 | [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-10-15 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-10-15 |
-| [Crossed Signals](./practice/sql/crossed-signals) | SQL | Hard | 2026-10-15 |
+| [The Same Hour](./practice/sql/the-same-hour) | SQL | Hard | 2026-10-15 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-10-15 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-10-14 |

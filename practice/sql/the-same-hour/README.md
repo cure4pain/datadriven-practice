@@ -1,8 +1,8 @@
-# Crossed Signals
+# The Same Hour
 
-*No shared key, only a shared clock.*
+*The alarm rang during the commercials*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/crossed_signals)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_same_hour)
 
 ## How it went
 
