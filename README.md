@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-10-14 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-14 |
-| [Best Day for Ad Revenue](./practice/sql/best-day-for-ad-revenue) | SQL | Medium | 2026-10-14 |
+| [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-10-14 |
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-10-14 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-10-14 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-14 |
