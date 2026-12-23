@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-10-15 |
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-10-15 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-15 |
-| [Content Page Spreads](./practice/sql/content-page-spreads) | SQL | Hard | 2026-10-15 |
+| [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-10-15 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-10-15 |
 | [Crossed Signals](./practice/sql/crossed-signals) | SQL | Hard | 2026-10-15 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-10-15 |

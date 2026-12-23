@@ -1,8 +1,8 @@
-# Content Page Spreads
+# Facing Pages
 
-*Content, laid out in two columns.*
+*Articles and podcasts are dating now*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/content_page_spreads)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/facing_pages)
 
 ## How it went
 
