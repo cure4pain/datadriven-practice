@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-10-16 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-16 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-10-16 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-16 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-16 |
