@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-16 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-10-15 |
 | [The Final Sale](./practice/sql/the-final-sale) | SQL | Hard | 2026-10-15 |
-| [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Hard | 2026-10-15 |
+| [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-10-15 |
 | [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-10-15 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-10-15 |
 | [The Same Hour](./practice/sql/the-same-hour) | SQL | Hard | 2026-10-15 |
