@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mildseven), committed here
 |---|---|---|---|
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-16 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-10-16 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-16 |
+| [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-16 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-16 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-16 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-10-15 |
